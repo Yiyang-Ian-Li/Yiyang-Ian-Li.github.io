@@ -254,17 +254,17 @@ export default function PublicationsList({ config, publications, embedded = fals
             )}
 
             {/* Publications Grid */}
-            <div>
+            <div className="@container">
                 {filteredPublications.length === 0 ? (
                     <div className="text-center py-12 text-neutral-500">
                         No publications found matching your criteria.
                     </div>
                 ) : (
                     <>
-                        <div className="space-y-6 xl:hidden">
+                        <div className="space-y-6 @[42rem]:hidden">
                             {filteredPublications.map((pub, index) => renderPublicationCard(pub, index))}
                         </div>
-                        <div className="hidden gap-6 xl:grid xl:grid-cols-2">
+                        <div className="hidden gap-6 @[42rem]:grid @[42rem]:grid-cols-2">
                             <div className="space-y-6">
                                 {leftColumnPublications.map((pub) => {
                                     const originalIndex = filteredPublications.indexOf(pub);
