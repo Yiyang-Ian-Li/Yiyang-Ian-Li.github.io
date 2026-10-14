@@ -1,4 +1,16 @@
 [[publications]]
+id = "li2026egoalign"
+title = "EgoAlign: Situated 3D Understanding without Situation Descriptions"
+authors = ["Yiyang Li", "Tianyi Ma", "Zehong Wang", "Yanfang Ye"]
+journal = "Preprint"
+year = 2026
+type = "preprint"
+preview = "egoalign.png"
+arxiv = "https://arxiv.org/abs/2610.16176"
+github = "https://github.com/Yiyang-Ian-Li/EgoAlign"
+huggingface = "https://huggingface.co/collections/Yiyang-Ian-Li/egoalign"
+
+[[publications]]
 id = "li2026ocm"
 title = "Object-Centric Environment Modeling for Agentic Tasks"
 authors = ["Yiyang Li", "Tianyi Ma", "Zehong Wang", "Yijun Ma", "Yanfang Ye"]
