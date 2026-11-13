@@ -86,6 +86,5 @@ export function loadPublications(filename: string): Publication[] {
         keywords,
         researchArea: detectResearchArea(pub.title, keywords),
       } satisfies Publication;
-    })
-    .sort((a, b) => b.year - a.year);
+    });
 }
