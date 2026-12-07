@@ -117,7 +117,7 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en" className="scroll-smooth" suppressHydrationWarning>
+    <html lang="en" className="scroll-smooth lg:overscroll-y-none" suppressHydrationWarning>
       <head>
         <link rel="canonical" href={siteUrl} />
         <link rel="icon" href={config.site.favicon} type="image/png" />

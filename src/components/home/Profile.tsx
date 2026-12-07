@@ -83,10 +83,9 @@ export default function Profile({ author, social, features, researchInterests }:
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
-            className="sticky top-8"
         >
             {/* Profile Image */}
-            <div className="w-64 h-64 mx-auto mb-6 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-200 hover:scale-105">
+            <div className="size-64 lg:size-[clamp(5rem,calc(100dvh-29rem),16rem)] mx-auto mb-6 rounded-2xl overflow-hidden shadow-lg hover:shadow-xl transition-all duration-200 hover:scale-105">
                 <Image
                     src={author.avatar}
                     alt={author.name}
@@ -111,7 +110,7 @@ export default function Profile({ author, social, features, researchInterests }:
             </div>
 
             {/* Contact Links */}
-            <div className="mx-auto mb-6 max-w-[17rem] space-y-1 px-2">
+            <div className="mx-auto mb-6 max-w-[17rem] space-y-1 px-2 last:mb-0">
                 {socialLinks.map((link) => {
                     return (
                         <a

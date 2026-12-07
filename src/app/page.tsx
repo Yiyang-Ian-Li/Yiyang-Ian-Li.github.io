@@ -126,9 +126,9 @@ export default function Home() {
       {/* Main Content Grid */}
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
 
-        {/* Left Column - Profile (Fixed on large screens) */}
+        {/* Left Column - Profile */}
         <div className="lg:col-span-1">
-          <div className="lg:fixed lg:w-[calc((100vw-72rem)/2+16rem)] lg:max-w-[20rem]">
+          <div className="lg:fixed lg:top-28 lg:w-[min(20rem,calc((100vw-10rem)/3))]">
             <Profile
               author={config.author}
               social={config.social}
