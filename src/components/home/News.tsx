@@ -1,6 +1,7 @@
 'use client';
 
 import { motion } from 'framer-motion';
+import { useState } from 'react';
 import ReactMarkdown from 'react-markdown';
 
 export interface NewsItem {
@@ -14,6 +15,9 @@ interface NewsProps {
 }
 
 export default function News({ items, title = 'News' }: NewsProps) {
+    const [expanded, setExpanded] = useState(false);
+    const limit = 5;
+    const visibleItems = expanded ? items : items.slice(0, limit);
     return (
         <motion.section
             initial={{ opacity: 0, y: 20 }}
@@ -22,7 +26,7 @@ export default function News({ items, title = 'News' }: NewsProps) {
         >
             <h2 className="text-2xl font-serif font-bold text-primary mb-4">{title}</h2>
             <div className="space-y-3">
-                {items.map((item, index) => (
+                {visibleItems.map((item, index) => (
                     <div key={index} className="flex items-start space-x-3">
                         <span className="text-xs text-neutral-500 mt-1 w-16 flex-shrink-0">{item.date}</span>
                         <div className="text-sm text-neutral-700">
@@ -45,6 +49,16 @@ export default function News({ items, title = 'News' }: NewsProps) {
                     </div>
                 ))}
             </div>
+            {items.length > limit && (
+                <button
+                    type="button"
+                    aria-expanded={expanded}
+                    onClick={() => setExpanded(value => !value)}
+                    className="mt-3 text-sm font-medium text-accent hover:underline"
+                >
+                    {expanded ? 'Show less' : 'Show more'}
+                </button>
+            )}
         </motion.section>
     );
 }
