@@ -1,3 +1,3 @@
 My name is **Yiyang (Ian) Li**, a third-year Ph.D. student in the Department of Computer Science and Engineering at the University of Notre Dame. My advisor is [Prof. Yanfang (Fanny) Ye](http://yes-lab.org/). Before joining Notre Dame, I received my B.E. degree in Artificial Intelligence from Northeastern University (China) in 2024.
 
-My research interests are **LLM agent optimization** and **spatial intelligence**. I am interested in how agents can improve with experience and how language models can learn spatial and temporal relationships from multimodal data. For more details, please check my CV [here](/CV_YiyangLi.pdf).
+My research interests are **LLM agent optimization** and **spatial intelligence**. I am interested in how agents can improve with experience and how language models can learn spatial and temporal relationships from multimodal data. For more details, see [my CV](/CV_YiyangLi.pdf).
