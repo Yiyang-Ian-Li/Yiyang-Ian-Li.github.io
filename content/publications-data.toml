@@ -2,9 +2,9 @@
 id = "li2026egoalign"
 title = "EgoAlign: Situated 3D Understanding without Situation Descriptions"
 authors = ["Yiyang Li", "Tianyi Ma", "Zehong Wang", "Yanfang Ye"]
-journal = "Preprint"
-year = 2026
-type = "preprint"
+conference = "ICLR"
+year = 2027
+type = "conference"
 preview = "egoalign.png"
 arxiv = "https://arxiv.org/abs/2610.16176"
 github = "https://github.com/Yiyang-Ian-Li/EgoAlign"
